@@ -26,7 +26,10 @@ El sistema se compone de dos servicios principales aislados en una red interna d
 ```text
 proyecto-2-docker/
 │
-├── .env                  # Variables de entorno (credenciales y puertos)
 ├── .env.example          # Plantilla de ejemplo para las variables de entorno
 ├── docker-compose.yml    # Archivo de orquestación de contenedores
 └── README.md             # Documentación oficial del proyecto
+
+## Configuración local
+
+Copia .env.example a .env, personaliza los valores y ejecuta docker compose up -d. El archivo .env está excluido de Git.
