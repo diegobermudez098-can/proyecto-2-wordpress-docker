@@ -1,6 +1,6 @@
 # Proyecto 2: Despliegue de WordPress con Docker Compose y Persistencia de Datos
 
-Repositorio desarrollado en el marco del programa de **Análisis y Desarrollo de Software (ADSO) - SENA**. Este proyecto implementa un entorno web completo y persistente utilizando **Docker** y **Docker Compose**, integrando un servidor de aplicaciones WordPress junto a una base de datos relacional MySQL.
+Repositorio desarrollado en el marco del programa de **Análisis y Desarrollo de Software (ADSO)**. Este proyecto implementa un entorno web completo y persistente utilizando **Docker** y **Docker Compose**, integrando un servidor de aplicaciones WordPress junto a una base de datos relacional MySQL.
 
 ---
 
